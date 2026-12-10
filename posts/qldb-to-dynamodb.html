@@ -35,10 +35,10 @@
         <div class="article-meta"><span>6 December 2026</span><span>6 min read</span><span>AWS · DynamoDB · Migration</span></div>
         <div class="article-body"><p>At AWS, I migrated a large-scale data system from QLDB to DynamoDB. The headline numbers are simple — 750 TPS, $8,000 a month saved — but the work underneath them is where the lessons are.</p><h2>Why move at all</h2><p>The old system carried pieces that no longer earned their keep: Lambda in a path that needed steadier throughput, and a Glue crawler dependency that added cost and moving parts. A migration is only worth doing if the target system is simpler to run, not just newer.</p><h2>What changed</h2><ul><li><strong>DynamoDB as the store</strong>, modelled for the access patterns the service actually uses, at 750 TPS.</li><li><strong>Lambda replaced with ECS Fargate</strong> for the compute layer — a better fit for sustained, predictable load.</li><li><strong>Glue crawler dependency removed</strong>, cutting both cost and a failure mode.</li></ul><h2>What I took from it</h2><p>Most of the saving did not come from the database swap alone. It came from questioning every component in the old path and deleting the ones that were only there by history. That is the pattern I keep reusing: the cheapest, most reliable component is the one you remove.</p></div>
       </article>
-      <a class="back-btn" href="../writing.html" style="margin-top:24px">← More writing</a>
-
+      <a class="back-btn back-btn--after" href="../writing.html">← More writing</a>
       <footer>
         <span>© 2026 Sagar Darji</span>
+        <span class="site-meta">7 pages · 1 essay · <span class="views-label">Views</span> <img class="views-badge" src="https://visitor-badge.laobi.icu/badge?page_id=darjisagar7.github.io" alt="Page views"/></span>
         <div class="fl"><a href="https://github.com/darjisagar7" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/darjisagar7" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:darjisagar7@gmail.com">Email ↗</a></div>
       </footer>
   </main>
